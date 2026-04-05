@@ -1,0 +1,19 @@
+# Flutter related
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Web related
+build/web/
+
+# IDE related
+.idea/
+.vscode/
+*.iml
+
+# OS related
+.DS_Store
